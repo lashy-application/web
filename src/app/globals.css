@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Brand colors */
+:root {
+    --background: #fbf7f5;
+    --foreground: #2b2326;
+    --rose: #a35d6f;
+}
+
+/* Expose tokens as Tailwind classes: bg-background, text-rose, font-serif... */
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-rose: var(--rose);
+    --font-sans: var(--font-manrope);
+    --font-serif: var(--font-cormorant);
+}
+
+body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-manrope), sans-serif;
+}
